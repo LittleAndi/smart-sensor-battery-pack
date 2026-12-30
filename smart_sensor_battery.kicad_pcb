@@ -5168,7 +5168,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C25530"
+		(property "LCSC Part no." "C25741"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7796,7 +7796,7 @@
 				)
 			)
 		)
-		(property "Value" "2.7k"
+		(property "Value" "3.3k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "d385a9bd-dd4b-417a-b906-de25441e0ce3")
@@ -7831,7 +7831,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C2909332"
+		(property "LCSC Part no." "C25890"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7844,7 +7844,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-072K7L"
+		(property "MPN" "RC0402FR-073K3L"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8844,7 +8844,7 @@
 				)
 			)
 		)
-		(property "Value" "237k"
+		(property "Value" "200k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "8c07d81c-0edc-4d62-beab-c08906b19bdd")
@@ -8879,7 +8879,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C27001"
+		(property "LCSC Part no." "C25764"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8892,7 +8892,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-07237KL"
+		(property "MPN" "RC0402FR-07200KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

@@ -7333,7 +7333,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "237k"
+		(property "Value" "200k"
 			(at 218.44 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7377,7 +7377,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C27001"
+		(property "LCSC Part no." "C25764"
 			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7388,7 +7388,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-07237KL"
+		(property "MPN" "RC0402FR-07200KL"
 			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7526,7 +7526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.7k"
+		(property "Value" "3.3k"
 			(at 191.77 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7570,7 +7570,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C2909332"
+		(property "LCSC Part no." "C25890"
 			(at 189.23 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7581,7 +7581,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-072K7L"
+		(property "MPN" "RC0402FR-073K3L"
 			(at 189.23 90.17 0)
 			(hide yes)
 			(show_name no)
