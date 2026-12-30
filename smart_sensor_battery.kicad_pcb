@@ -165,6 +165,30 @@
 				)
 			)
 		)
+		(property "MPN" "APHHS1005SURCK"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cab98cfb-7416-53f9-aa76-016b0d6f5323")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Kingbright"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27a84704-f365-51a3-9722-e2418798ddf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/44a8cf7d-3f22-4753-8b6f-ab8714a7df3e")
 		(sheetname "/Battery Management/")
@@ -393,6 +417,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-07330RL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fad7b095-d195-579f-9286-b930f579efaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4405ccf-5863-5854-ae43-739b62d290c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/c8b3e0f4-4b6e-40cb-8193-352ae8b8c2f7")
 		(sheetname "/Battery Management/")
@@ -602,6 +650,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "M20-7860746"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d29fae4c-36f7-5b76-89fe-127f77659138")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31fedfd0-c5d4-5f84-acac-f9cf9cb52e02")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1185,6 +1257,30 @@
 				)
 			)
 		)
+		(property "MPN" "BQ21040DBVR"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e63324f-ebb0-5d8a-bfac-1b2e4c134ce4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52a88bc0-26e9-536f-8bcb-c4b099b0521b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/f183bdab-5abf-450e-8390-c7b81333aa6d")
 		(sheetname "/Battery Management/")
@@ -1548,6 +1644,32 @@
 				)
 			)
 		)
+		(property "MPN" "BQ29700DSER"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f01ac738-c132-5b56-b115-894c13154f27")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24c9e4ff-817a-5000-a8b5-a9c5bd090eb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "WSON*1.5x1.5mm*P0.5mm*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/0104993e-9aa6-4085-b2b6-f0122ed6a4b6")
 		(sheetname "/Battery Management/")
@@ -1827,6 +1949,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-075M1L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b14c472-2353-539a-943b-f2194536d2ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93830931-f55a-5481-9387-c7dad2cdfb98")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/4dad6b5d-feb4-4dc5-a37a-4b4481bb6d2e")
 		(sheetname "/Battery Management/")
@@ -2036,6 +2182,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A225KO8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6667619d-334f-57b5-8f05-d38559868613")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "738cac07-5dfe-5891-8e20-bf34526e0dbe")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2255,6 +2425,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K2L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "123a1310-7f3c-5be4-9ef0-db2ef3bad714")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc6593bc-b57e-576b-a4ce-39485629ad39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/4ffffc34-3e36-4d03-ba9a-591dbcc46bf4")
 		(sheetname "/Battery Management/")
@@ -2465,6 +2659,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "708f1035-810e-5a25-bc4c-f682b7834896")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Alpha & Omega Semiconductor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfe25db6-1e6e-51a7-be81-94fdbe688d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2809,6 +3027,30 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb7552eb-5760-59b1-a30a-b564c09fb427")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "046bbb95-3c25-576c-bf57-bd90ace43883")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a0e6eca4-c7fb-436f-b4e9-88ea6de43236")
 		(sheetname "/")
@@ -3024,6 +3266,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-071ML"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a86ee96-b90b-5eb9-9d58-8505029872d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e40392f0-e0ed-5abb-b3c3-c496a0d3974d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/de489d2d-55fb-4359-8606-b4861595064d")
 		(sheetname "/Battery Management/")
@@ -3233,6 +3499,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "M20-7860546"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "167e3eab-4f49-5999-a202-c007f62c8c74")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5282cec9-e12e-5125-a52c-9238327045e1")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3714,6 +4004,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "M20-7860746"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6b407e8-3251-5c2d-8981-d2919419aecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1eb4894-1344-5423-bdbd-8467bc74bce3")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4290,6 +4604,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K2L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "399e47e2-2555-5526-ab38-459ef2d59f89")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bf8c5ee-9755-53d1-a243-9af56346bf3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/c80a0434-d93e-4f85-b2f0-d2a788e50c58")
 		(sheetname "/Battery Management/")
@@ -4605,6 +4943,30 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7631bc04-a2e9-526d-9243-0c92568fa3b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6df118b-7bf1-54e9-b038-c31d9d417915")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/8fab61b1-38a2-4a71-add3-883661e4c63a")
 		(sheetname "/Battery Management/")
@@ -4819,6 +5181,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e4e16d5-3614-5822-a239-21622fc5b140")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb9112ff-fb16-55cc-ae69-ebda9e80c28b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/41d6c1aa-1161-4a4f-9584-638ee19c1422")
 		(sheetname "/")
@@ -5028,6 +5414,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "M20-7860746"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "430f3692-bcdb-5d43-81d1-4f080e123509")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d805fc4-0546-50b0-a566-b9583f99a2dd")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5611,6 +6021,30 @@
 				)
 			)
 		)
+		(property "MPN" "CL10A225KO8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b9c91e6-1b58-55d3-8569-2cdcb855b04f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77ddf6d4-c096-5f92-82fd-ff778a7c7dcd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/1b6a923a-f22e-4d70-925f-bb81778e57c6")
 		(sheetname "/Battery Management/")
@@ -5822,6 +6256,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70db32d6-bb64-5cba-9c48-f07e84dc012b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d8c9c5e-b8b0-590f-9d7e-a7f34c51469a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6039,6 +6497,30 @@
 				)
 			)
 		)
+		(property "MPN" "CL10A225KO8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e8eae81-fa9b-5d52-9f2a-1f48b805c8ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f5de31f-cdac-54c1-8fe0-85683df9b5c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/d1472b7d-8864-4586-82e6-4bc51674059e")
 		(sheetname "/Battery Management/")
@@ -6249,6 +6731,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CSD85301Q2"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecc6d713-e32d-5915-a8f7-3baeaee14073")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "712adbd2-88c1-521d-9d41-dcfb82a8921e")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6479,6 +6985,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-071ML"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88bd1fac-dda9-5fc7-a151-35fe88d71c8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "559dd88f-b55e-59df-904b-afd0f8da2a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/d4a48163-a396-4bf8-8fa3-00558583f04c")
 		(sheetname "/Battery Management/")
@@ -6694,6 +7224,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46956fac-18b2-5ddd-abb1-d474672127a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd37e297-c2df-5101-98ec-fb657957c625")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7469f561-045c-4c03-87df-0b8fc6303c8c")
 		(sheetname "/")
@@ -6903,6 +7457,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RT9080-33GJ5"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78f23618-21c0-54a5-84c5-97effd6db90f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Richtek"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e14c2e3-e246-5fe8-89f8-b20c86bbd3a1")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7266,6 +7844,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K7L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1674d7ee-c71a-5b79-a54b-6f2dfd38d48f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dcc5679-9df7-58c3-9c6f-930a30a2ebda")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/bc18b4c4-8de4-4dae-822f-d114860c8d9d")
 		(sheetname "/Battery Management/")
@@ -7463,6 +8065,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e18fcde-890d-419c-8fb9-40f899b83b59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SHTC3-TR-2.5KS"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a9fceb6-b2d8-589b-8b0b-434f00a314e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sensirion"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5d5119f-74c3-5d11-aa47-a9ee96fedd13")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part no." "C194656"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58974140-e1bb-5dd3-a716-b9f410a8494f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7774,6 +8415,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-075M1L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4a8c324-3486-50b8-b23b-e2fed7ce6923")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa42f5fd-6b15-5672-a315-d3fd778148fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/24758572-d37c-42d6-94fe-14b510540e4f/942915a7-a1ff-4942-984e-a31892f8f826")
 		(sheetname "/Battery Management/")
@@ -7989,6 +8654,30 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1144028-3420-5207-ab49-1e88f1286d0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9cad1c0-5cca-5e51-a801-c987128cc34e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d4e08e76-b43b-4c15-9f27-018481acb665")
 		(sheetname "/")
@@ -8199,6 +8888,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07237KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8c2e596-294b-54f6-8b64-35f6cd1658bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "219e2de9-1999-5948-aa14-dca5846961bd")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
