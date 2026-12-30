@@ -1,0 +1,93 @@
+(footprint "NTC_WirePads_1x02"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Two solder pads for a leaded 10k NTC (103AT-2) taped to the cell")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "53554b32-9eb9-49c1-acbf-ffd44f02c1f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NTC_WirePads_1x02"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8217b52-f432-403e-aae5-4806b614c9ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq21040.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cfee6164-3a0b-49bb-9cd6-c0bde4ec1a62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Two solder pads for a leaded 10k NTC (103AT-2) taped to the cell"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f540dcd9-c027-47dd-bda8-6c38f265f744")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(fp_rect
+		(start -0.8 -1.6)
+		(end 0.8 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8d2e559d-cd6f-44c4-a3c7-115d258790cb")
+	)
+	(fp_rect
+		(start -0.7 -1.5)
+		(end 0.7 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "176a1bd5-9027-4ba7-9a8e-c6fc552da8ee")
+	)
+	(pad "1" smd roundrect
+		(at 0 0.905)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "49068c73-206e-4e88-bac0-cb7926519677")
+	)
+	(pad "2" smd roundrect
+		(at 0 -0.905)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "7158886c-3aec-4ce7-8326-eea4f96625bf")
+	)
+	(embedded_fonts no)
+)

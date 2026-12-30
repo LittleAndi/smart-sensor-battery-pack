@@ -3955,6 +3955,18 @@
 		(uuid "8c29c64f-271a-4db2-9e99-aeb7b573d6f0")
 	)
 	(junction
+		(at 215.9 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2726371d-6b5f-465a-bc22-30fed3accc3c")
+	)
+	(junction
+		(at 215.9 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e82baac-ae38-4cd3-a925-1ac6d7502c20")
+	)
+	(junction
 		(at 86.36 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4085,6 +4097,26 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2db245d-be86-4ce0-8692-91e7988f84d8")
+	)
+	(wire
+		(pts
+			(xy 215.9 87.63) (xy 231.14 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "205df0aa-ccf7-42cb-8574-6cce79e48771")
+	)
+	(wire
+		(pts
+			(xy 215.9 95.25) (xy 231.14 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "298fd06a-8bb7-4fae-b0fe-39e189eb4559")
 	)
 	(wire
 		(pts
@@ -6495,7 +6527,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "237k"
 			(at 218.44 92.7099 0)
 			(effects
 				(font
@@ -6531,7 +6563,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part no." "C25744"
+		(property "LCSC Part no." "C27001"
 			(at 215.9 91.44 0)
 			(effects
 				(font
@@ -6550,6 +6582,84 @@
 			(project "customPCB"
 				(path "/ae49055e-b3e4-4a61-b350-bee87e41b584/24758572-d37c-42d6-94fe-14b510540e4f"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "smart_sensor_battery:R")
+		(at 231.14 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6b9ff368-9530-4cc2-a605-6bd73efc3692")
+		(property "Reference" "TH1"
+			(at 233.68 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k NTC 103AT-2"
+			(at 233.68 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:NTC_WirePads_1x02"
+			(at 229.362 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq21040.pdf"
+			(at 231.14 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Two solder pads for a leaded 10k NTC (103AT-2) taped to the cell"
+			(at 231.14 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part no." ""
+			(at 231.14 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b5bb7946-2f88-4bd9-94c5-082b4195509d")
+		)
+		(pin "2"
+			(uuid "12cc73a3-b0ed-4b7f-a275-ddc4e038b955")
+		)
+		(instances
+			(project "customPCB"
+				(path "/ae49055e-b3e4-4a61-b350-bee87e41b584/24758572-d37c-42d6-94fe-14b510540e4f"
+					(reference "TH1")
 					(unit 1)
 				)
 			)
