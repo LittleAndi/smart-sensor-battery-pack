@@ -2985,7 +2985,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1M"
+		(property "Value" "1M"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3021,7 +3021,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C26092"
+		(property "LCSC Part no." "C26083"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6329,7 +6329,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1M"
+		(property "Value" "1M"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6365,7 +6365,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C26092"
+		(property "LCSC Part no." "C26083"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6756,7 +6756,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS7A0533PDBV"
+		(property "Value" "RT9080-33GJ5"
 			(at 0.5 -3.5 0)
 			(layer "F.Fab")
 			(uuid "0aafb95c-10a8-4ee3-bc02-e6d55ba4f678")
@@ -6767,7 +6767,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a05.pdf"
+		(property "Datasheet" "https://www.richtek.com/assets/product_file/RT9080/DS9080-09.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6779,7 +6779,7 @@
 				)
 			)
 		)
-		(property "Description" "200-mA Ultra-Low-Iq LDO, 3.3V, SOT-23-5"
+		(property "Description" "600-mA Ultra-Low-Iq LDO, 3.3V, TSOT-23-5"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6791,7 +6791,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C493453"
+		(property "LCSC Part no." "C841192"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7114,7 +7114,7 @@
 				)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "2.7k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "d385a9bd-dd4b-417a-b906-de25441e0ce3")
@@ -7149,7 +7149,7 @@
 				)
 			)
 		)
-		(property "LCSC Part no." "C25862"
+		(property "LCSC Part no." "C2909332"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

@@ -5250,7 +5250,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS7A0533PDBV"
+		(property "Value" "RT9080-33GJ5"
 			(at 86.36 58.42 0)
 			(effects
 				(font
@@ -5267,7 +5267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a05.pdf"
+		(property "Datasheet" "https://www.richtek.com/assets/product_file/RT9080/DS9080-09.pdf"
 			(at 86.36 53.34 0)
 			(effects
 				(font
@@ -5276,7 +5276,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "200-mA Ultra-Low-Iq LDO, 3.3V, SOT-23-5"
+		(property "Description" "600-mA Ultra-Low-Iq LDO, 3.3V, TSOT-23-5"
 			(at 86.36 66.04 0)
 			(effects
 				(font
@@ -5285,7 +5285,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part no." "C493453"
+		(property "LCSC Part no." "C841192"
 			(at 86.36 66.04 0)
 			(effects
 				(font
@@ -6640,7 +6640,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "2.7k"
 			(at 191.77 91.4399 0)
 			(effects
 				(font
@@ -6676,7 +6676,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part no." "C25862"
+		(property "LCSC Part no." "C2909332"
 			(at 189.23 90.17 0)
 			(effects
 				(font
@@ -7150,7 +7150,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1M"
+		(property "Value" "1M"
 			(at 207.01 127 90)
 			(effects
 				(font
@@ -7185,7 +7185,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part no." "C26092"
+		(property "LCSC Part no." "C26083"
 			(at 207.01 130.81 90)
 			(effects
 				(font
@@ -7293,7 +7293,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1M"
+		(property "Value" "1M"
 			(at 199.39 127 90)
 			(effects
 				(font
@@ -7328,7 +7328,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part no." "C26092"
+		(property "LCSC Part no." "C26083"
 			(at 199.39 130.81 90)
 			(effects
 				(font
